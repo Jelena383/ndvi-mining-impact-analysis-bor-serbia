@@ -29,7 +29,7 @@ The study area includes four major mining sites:
 - Cerovo Mine,
 - and Borska Reka Mine.
 
-The region represents one of the most significant mining and metallurgical areas in Serbia, characterized by long term copper extraction activities and intensive anthropogenic environmental pressures. :contentReference[oaicite:0]{index=0}
+The region represents one of the most significant mining and metallurgical areas in Serbia, characterized by long term copper extraction activities and intensive anthropogenic environmental pressures.
 
 # Data Sources and Software
 
@@ -39,13 +39,13 @@ The analysis was performed using:
 - USGS EarthExplorer data,
 - QGIS 3.28 LTR,
 - Data Plotly plugin,
-- and GIS based zonal statistics analysis. :contentReference[oaicite:1]{index=1}
+- and GIS based zonal statistics analysis. 
 
 All spatial data were processed in:
 
 - EPSG:32634 (UTM Zone 34N, WGS 84).
 
-Cloud cover thresholds below 10% were used in order to ensure reliable NDVI interpretation. :contentReference[oaicite:2]{index=2}
+Cloud cover thresholds below 10% were used in order to ensure reliable NDVI interpretation.
 
 # GIS and Remote Sensing Methodology
 
@@ -58,7 +58,7 @@ The following spatial zones were defined:
 - 500 m buffer zone → immediate mining influence,
 - 1 km buffer zone → moderate influence,
 - 2 km buffer zone → extended influence,
-- control zone → areas outside all mining influence buffers. :contentReference[oaicite:3]{index=3}
+- control zone → areas outside all mining influence buffers. 
 
 The control zone was used as a reference area for comparison of natural vegetation dynamics and broader climatic influences.
 
@@ -71,7 +71,7 @@ Vegetation dynamics were evaluated using the:
 computed from Landsat 9 spectral bands:
 
 - Near Infrared (NIR – Band 5),
-- Red spectrum (RED – Band 4). :contentReference[oaicite:4]{index=4}
+- Red spectrum (RED – Band 4).
 
 NDVI values range from:
 
@@ -97,7 +97,7 @@ The workflow enabled:
 - quantification of vegetation degradation,
 - and detection of vegetation recovery patterns.
 
-The results were additionally analyzed through statistical charts and temporal NDVI change assessment. :contentReference[oaicite:5]{index=5}
+The results were additionally analyzed through statistical charts and temporal NDVI change assessment. 
 
 # Key Findings
 
@@ -108,9 +108,9 @@ The results demonstrated:
 - a general decrease in NDVI values during 2023–2024,
 - partial vegetation recovery during 2025,
 - spatial variability of degradation intensity,
-- and the combined influence of mining activities and climatic conditions on vegetation dynamics. :contentReference[oaicite:6]{index=6}
+- and the combined influence of mining activities and climatic conditions on vegetation dynamics. 
 
-Unexpectedly, the control zone exhibited the strongest relative NDVI decrease, suggesting that regional climatic stress, particularly drought conditions, played a major role in vegetation degradation during the study period. :contentReference[oaicite:7]{index=7}
+Unexpectedly, the control zone exhibited the strongest relative NDVI decrease, suggesting that regional climatic stress, particularly drought conditions, played a major role in vegetation degradation during the study period. 
 
 The analysis confirmed that mining activities contribute to vegetation degradation, although environmental responses are influenced by both anthropogenic and natural factors.
 
@@ -120,7 +120,7 @@ The spatial analysis demonstrated that:
 
 - vegetation degradation patterns extend beyond immediate mining areas,
 - mining related environmental influence can be detected up to 2 km from mining locations,
-- and spatial vegetation dynamics require long term monitoring approaches integrating both remote sensing and environmental datasets. :contentReference[oaicite:8]{index=8}
+- and spatial vegetation dynamics require long term monitoring approaches integrating both remote sensing and environmental datasets.
 
 # Software and Analytical Methods
 
